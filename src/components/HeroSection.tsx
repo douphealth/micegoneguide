@@ -25,7 +25,7 @@ const HeroSection = () => {
             <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-accent font-body">
               Evidence-Based Mouse Control
             </p>
-            <h1 className="font-display text-4xl font-700 leading-[1.1] text-foreground md:text-5xl lg:text-6xl text-balance">
+            <h1 className="font-display text-3xl font-700 leading-[1.1] text-foreground sm:text-4xl md:text-5xl lg:text-6xl text-balance">
               Find the right guide for your mouse problem
             </h1>
           </div>
