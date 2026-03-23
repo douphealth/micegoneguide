@@ -2,6 +2,7 @@ import StickyNav from "@/components/StickyNav";
 import HeroSection from "@/components/HeroSection";
 import SeasonalBanner from "@/components/SeasonalBanner";
 import TrustBar from "@/components/TrustBar";
+import TrendingCarousel from "@/components/TrendingCarousel";
 import DiagnosticQuiz from "@/components/DiagnosticQuiz";
 import StatsSection from "@/components/StatsSection";
 import SituationPicker from "@/components/SituationPicker";
@@ -18,6 +19,7 @@ const Index = () => (
     <StickyNav />
     <HeroSection />
     <SeasonalBanner />
+    <TrendingCarousel />
     <TrustBar />
     <div id="diagnostic-quiz">
       <DiagnosticQuiz />
