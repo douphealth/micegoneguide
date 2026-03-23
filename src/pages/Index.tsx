@@ -19,11 +19,11 @@ const Index = () => (
     <StickyNav />
     <HeroSection />
     <SeasonalBanner />
-    <TrendingCarousel />
     <TrustBar />
     <div id="diagnostic-quiz">
       <DiagnosticQuiz />
     </div>
+    <TrendingCarousel />
     <StatsSection />
     <SituationPicker />
     <div id="featured-guides">
