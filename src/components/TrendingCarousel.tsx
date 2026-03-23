@@ -170,7 +170,7 @@ const TrendingCarousel = () => {
               href={a.link}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex w-[300px] shrink-0 flex-col justify-between rounded-xl border border-border bg-card p-5 transition-all duration-200 hover:shadow-xl hover:border-primary/30 hover:-translate-y-1 active:scale-[0.98]"
+              className="group flex w-[260px] sm:w-[300px] shrink-0 flex-col justify-between rounded-xl border border-border bg-card p-4 sm:p-5 transition-all duration-200 hover:shadow-xl hover:border-primary/30 hover:-translate-y-1 active:scale-[0.98]"
             >
               <div>
                 <div className="flex items-center gap-2 mb-3">
