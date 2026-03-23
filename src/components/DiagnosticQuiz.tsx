@@ -266,7 +266,7 @@ const DiagnosticQuiz = () => {
                 {questions.map((_, i) => (
                   <div
                     key={i}
-                    className={`flex h-7 w-7 items-center justify-center rounded-full text-xs font-bold font-body transition-all duration-300 ${
+                    className={`flex h-6 w-6 sm:h-7 sm:w-7 items-center justify-center rounded-full text-[10px] sm:text-xs font-bold font-body transition-all duration-300 ${
                       i < step - 1
                         ? "bg-primary text-primary-foreground shadow-md shadow-primary/20"
                         : i === step - 1
