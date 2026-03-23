@@ -1,11 +1,23 @@
 import useScrollReveal from "@/hooks/useScrollReveal";
+import footerBg from "@/assets/footer-cta-bg.jpg";
 
 const FooterCTA = () => {
   const ref = useScrollReveal(0);
 
   return (
-    <section ref={ref} className="border-t border-border bg-primary py-20 md:py-24">
-      <div className="mx-auto max-w-3xl px-6 text-center">
+    <section ref={ref} className="relative overflow-hidden py-24 md:py-32">
+      {/* Background image */}
+      <div className="absolute inset-0">
+        <img
+          src={footerBg}
+          alt="Protected suburban home at sunset"
+          className="h-full w-full object-cover"
+          loading="lazy"
+        />
+        <div className="absolute inset-0 bg-primary/85" />
+      </div>
+
+      <div className="relative mx-auto max-w-3xl px-6 text-center">
         <h2 className="font-display text-3xl font-600 text-primary-foreground md:text-4xl text-balance">
           Don't wait — mice multiply fast
         </h2>
