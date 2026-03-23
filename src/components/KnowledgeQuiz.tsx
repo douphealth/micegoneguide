@@ -274,7 +274,7 @@ const KnowledgeQuiz = () => {
               </div>
             </div>
 
-            <h3 className="font-display text-2xl font-700 text-foreground text-balance md:text-3xl" style={{ lineHeight: '1.2' }}>
+            <h3 className="font-display text-xl sm:text-2xl font-700 text-foreground text-balance md:text-3xl" style={{ lineHeight: '1.2' }}>
               {question.question}
             </h3>
 
