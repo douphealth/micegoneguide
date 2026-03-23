@@ -376,10 +376,10 @@ const DiagnosticQuiz = () => {
               </div>
             </div>
 
-            <div className="mt-10 flex flex-wrap gap-4">
+            <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4">
               <button
                 onClick={restart}
-                className="inline-flex items-center gap-2 rounded-xl border-2 border-border px-6 py-3 text-sm font-bold text-foreground transition-all hover:bg-muted hover:shadow-sm active:scale-[0.97] font-body"
+                className="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-border px-6 py-3 text-sm font-bold text-foreground transition-all hover:bg-muted hover:shadow-sm active:scale-[0.97] font-body"
               >
                 Retake Assessment
               </button>
@@ -387,7 +387,7 @@ const DiagnosticQuiz = () => {
                 href="https://micegoneguide.com/how-to-get-rid-of-mice/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-xl bg-primary px-8 py-3 text-sm font-bold text-primary-foreground shadow-lg shadow-primary/20 transition-all hover:shadow-xl hover:-translate-y-0.5 active:scale-[0.97] font-body"
+                className="inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-8 py-3 text-sm font-bold text-primary-foreground shadow-lg shadow-primary/20 transition-all hover:shadow-xl hover:-translate-y-0.5 active:scale-[0.97] font-body"
               >
                 Go to Removal Guide <ChevronRight className="h-4 w-4" />
               </a>
