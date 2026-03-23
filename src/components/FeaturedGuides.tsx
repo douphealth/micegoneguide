@@ -133,7 +133,7 @@ const FeaturedGuides = () => {
                     {g.tag}
                   </span>
                 </div>
-                <div className="flex flex-1 flex-col justify-between p-5">
+                <div className="flex flex-1 flex-col justify-between p-3 sm:p-5">
                   <div>
                     <h3 className="font-display text-lg font-600 text-foreground group-hover:text-primary transition-colors">
                       {g.title}
