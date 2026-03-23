@@ -161,27 +161,39 @@ const DiagnosticQuiz = () => {
   };
 
   return (
-    <section ref={sectionRef} className="py-20 md:py-28 bg-muted/30">
-      <div className="mx-auto max-w-3xl px-6">
+    <section ref={sectionRef} className="relative py-20 md:py-28 overflow-hidden">
+      {/* Decorative background */}
+      <div className="absolute inset-0 bg-gradient-to-br from-primary/[0.04] via-transparent to-accent/[0.04]" />
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] rounded-full bg-primary/[0.03] blur-3xl pointer-events-none" />
+
+      <div className="relative mx-auto max-w-3xl px-6">
         {/* Intro */}
         {step === 0 && (
           <div className="text-center">
+            <div className="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-primary/10 shadow-lg shadow-primary/5">
+              <AlertTriangle className="h-8 w-8 text-primary" strokeWidth={1.5} />
+            </div>
             <span className="inline-block rounded-full bg-primary/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-primary font-body">
-              Interactive Assessment
+              Interactive Assessment Tool
             </span>
-            <h2 className="mt-4 font-display text-3xl font-600 text-foreground md:text-4xl text-balance leading-[1.15]">
+            <h2 className="mt-4 font-display text-3xl font-600 text-foreground md:text-4xl lg:text-5xl text-balance leading-[1.1]">
               Do you have a mouse problem?
             </h2>
             <p className="mx-auto mt-4 max-w-lg text-lg text-muted-foreground font-body text-pretty">
-              Answer 5 quick questions and we'll diagnose your situation — then point you to the exact guide you need.
+              Answer 5 quick questions and we'll diagnose your risk level — then point you to the exact guide you need.
             </p>
             <button
               onClick={() => setStep(1)}
-              className="mt-8 inline-flex items-center gap-2 rounded-md bg-primary px-8 py-3.5 text-sm font-semibold text-primary-foreground transition-shadow hover:shadow-lg active:scale-[0.97] font-body"
+              className="mt-8 inline-flex items-center gap-2 rounded-lg bg-primary px-10 py-4 text-base font-semibold text-primary-foreground shadow-lg shadow-primary/20 transition-all hover:shadow-xl hover:shadow-primary/30 hover:-translate-y-0.5 active:scale-[0.97] font-body"
             >
-              Start the Assessment <ChevronRight className="h-4 w-4" />
+              Start the Assessment <ChevronRight className="h-5 w-5" />
             </button>
             <p className="mt-3 text-xs text-muted-foreground font-body">Takes less than 60 seconds · No signup required</p>
+            <div className="mt-6 flex items-center justify-center gap-6 text-xs text-muted-foreground font-body">
+              <span className="flex items-center gap-1.5"><CheckCircle2 className="h-3.5 w-3.5 text-primary" /> Evidence-based</span>
+              <span className="flex items-center gap-1.5"><CheckCircle2 className="h-3.5 w-3.5 text-primary" /> Personalized results</span>
+              <span className="flex items-center gap-1.5"><CheckCircle2 className="h-3.5 w-3.5 text-primary" /> Free forever</span>
+            </div>
           </div>
         )}
 

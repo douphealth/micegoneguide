@@ -109,14 +109,21 @@ const KnowledgeQuiz = () => {
   const grade = getGrade(score, total);
 
   return (
-    <section ref={sectionRef} className="py-20 md:py-28">
-      <div className="mx-auto max-w-3xl px-6">
+    <section ref={sectionRef} className="relative py-20 md:py-28 overflow-hidden">
+      {/* Decorative background */}
+      <div className="absolute inset-0 bg-gradient-to-tl from-accent/[0.04] via-transparent to-primary/[0.03]" />
+      <div className="absolute bottom-0 right-0 w-[600px] h-[600px] rounded-full bg-accent/[0.04] blur-3xl pointer-events-none" />
+
+      <div className="relative mx-auto max-w-3xl px-6">
         {!started ? (
           <div className="text-center">
+            <div className="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-accent/15 shadow-lg shadow-accent/10">
+              <BookOpen className="h-8 w-8 text-accent" strokeWidth={1.5} />
+            </div>
             <span className="inline-block rounded-full bg-accent/15 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-accent font-body">
-              Test Your Knowledge
+              Knowledge Quiz
             </span>
-            <h2 className="mt-4 font-display text-3xl font-600 text-foreground md:text-4xl text-balance leading-[1.15]">
+            <h2 className="mt-4 font-display text-3xl font-600 text-foreground md:text-4xl lg:text-5xl text-balance leading-[1.1]">
               How much do you know about mice?
             </h2>
             <p className="mx-auto mt-4 max-w-lg text-lg text-muted-foreground font-body text-pretty">
@@ -124,10 +131,14 @@ const KnowledgeQuiz = () => {
             </p>
             <button
               onClick={() => setStarted(true)}
-              className="mt-8 inline-flex items-center gap-2 rounded-md bg-accent px-8 py-3.5 text-sm font-semibold text-accent-foreground transition-shadow hover:shadow-lg active:scale-[0.97] font-body"
+              className="mt-8 inline-flex items-center gap-2 rounded-lg bg-accent px-10 py-4 text-base font-semibold text-accent-foreground shadow-lg shadow-accent/20 transition-all hover:shadow-xl hover:shadow-accent/30 hover:-translate-y-0.5 active:scale-[0.97] font-body"
             >
-              <BookOpen className="h-4 w-4" /> Start the Quiz
+              <BookOpen className="h-5 w-5" /> Start the Quiz
             </button>
+            <div className="mt-6 flex items-center justify-center gap-6 text-xs text-muted-foreground font-body">
+              <span className="flex items-center gap-1.5"><Trophy className="h-3.5 w-3.5 text-accent" /> Earn your grade</span>
+              <span className="flex items-center gap-1.5"><BookOpen className="h-3.5 w-3.5 text-accent" /> Learn as you go</span>
+            </div>
           </div>
         ) : finished ? (
           <div className="text-center">
