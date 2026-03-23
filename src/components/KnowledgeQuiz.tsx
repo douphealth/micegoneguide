@@ -124,7 +124,7 @@ const KnowledgeQuiz = () => {
   const grade = getGrade(score, total);
 
   return (
-    <section ref={sectionRef} className="relative py-24 md:py-32 overflow-hidden">
+    <section ref={sectionRef} className="relative py-14 sm:py-24 md:py-32 overflow-hidden">
       {/* Rich decorative background */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_50%_at_50%_100%,hsl(var(--accent)/0.08),transparent)]" />
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_40%_at_20%_0%,hsl(var(--primary)/0.06),transparent)]" />
