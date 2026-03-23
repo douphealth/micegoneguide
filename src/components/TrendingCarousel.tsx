@@ -130,7 +130,7 @@ const TrendingCarousel = () => {
               <TrendingUp className="h-4.5 w-4.5 text-destructive" strokeWidth={2} />
             </div>
             <div>
-              <h2 className="font-display text-xl font-600 text-foreground md:text-2xl">
+              <h2 className="font-display text-lg font-600 text-foreground sm:text-xl md:text-2xl">
                 Trending Now
               </h2>
               <p className="text-xs text-muted-foreground font-body flex items-center gap-1.5">
@@ -170,7 +170,7 @@ const TrendingCarousel = () => {
               href={a.link}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex w-[300px] shrink-0 flex-col justify-between rounded-xl border border-border bg-card p-5 transition-all duration-200 hover:shadow-xl hover:border-primary/30 hover:-translate-y-1 active:scale-[0.98]"
+              className="group flex w-[260px] sm:w-[300px] shrink-0 flex-col justify-between rounded-xl border border-border bg-card p-4 sm:p-5 transition-all duration-200 hover:shadow-xl hover:border-primary/30 hover:-translate-y-1 active:scale-[0.98]"
             >
               <div>
                 <div className="flex items-center gap-2 mb-3">

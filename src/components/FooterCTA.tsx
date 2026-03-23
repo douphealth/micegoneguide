@@ -17,7 +17,7 @@ const FooterCTA = () => {
         <div className="absolute inset-0 bg-primary/85" />
       </div>
 
-      <div className="relative mx-auto max-w-3xl px-6 text-center">
+      <div className="relative mx-auto max-w-3xl px-4 sm:px-6 text-center">
         <h2 className="font-display text-3xl font-600 text-primary-foreground md:text-4xl text-balance">
           Don't wait — mice multiply fast
         </h2>
@@ -25,7 +25,7 @@ const FooterCTA = () => {
           A single pair can produce over 60 offspring per year. 
           Start with the removal guide and take back your home today.
         </p>
-        <div className="mt-8 flex flex-wrap justify-center gap-4">
+        <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row flex-wrap justify-center gap-3 sm:gap-4">
           <a
             href="https://micegoneguide.com/how-to-get-rid-of-mice/"
             target="_blank"

@@ -172,14 +172,14 @@ const DiagnosticQuiz = () => {
   };
 
   return (
-    <section ref={sectionRef} className="relative py-24 md:py-32 overflow-hidden">
+    <section ref={sectionRef} className="relative py-14 sm:py-24 md:py-32 overflow-hidden">
       {/* Rich decorative background */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_50%_at_50%_-20%,hsl(var(--primary)/0.08),transparent)]" />
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_80%_100%,hsl(var(--accent)/0.06),transparent)]" />
       <div className="absolute top-20 left-10 w-72 h-72 rounded-full bg-primary/[0.04] blur-3xl pointer-events-none" />
       <div className="absolute bottom-20 right-10 w-96 h-96 rounded-full bg-accent/[0.04] blur-3xl pointer-events-none" />
 
-      <div className="relative mx-auto max-w-3xl px-6">
+      <div className="relative mx-auto max-w-3xl px-4 sm:px-6">
         {/* Intro */}
         {step === 0 && (
           <div className="text-center">
@@ -199,7 +199,7 @@ const DiagnosticQuiz = () => {
               </span>
             </div>
 
-            <h2 className="font-display text-4xl font-700 text-foreground md:text-5xl lg:text-6xl text-balance" style={{ lineHeight: '1.05' }}>
+            <h2 className="font-display text-3xl font-700 text-foreground sm:text-4xl md:text-5xl lg:text-6xl text-balance" style={{ lineHeight: '1.05' }}>
               Do you have a<br />
               <span className="text-primary">mouse problem?</span>
             </h2>
@@ -210,7 +210,7 @@ const DiagnosticQuiz = () => {
 
             <button
               onClick={() => setStep(1)}
-              className="group mt-10 relative inline-flex items-center gap-3 rounded-xl bg-primary px-12 py-5 text-lg font-bold text-primary-foreground shadow-2xl shadow-primary/25 transition-all duration-300 hover:shadow-3xl hover:shadow-primary/35 hover:-translate-y-1 active:scale-[0.97] font-body overflow-hidden"
+              className="group mt-8 sm:mt-10 relative inline-flex items-center gap-2 sm:gap-3 rounded-xl bg-primary px-8 py-4 sm:px-12 sm:py-5 text-base sm:text-lg font-bold text-primary-foreground shadow-2xl shadow-primary/25 transition-all duration-300 hover:shadow-3xl hover:shadow-primary/35 hover:-translate-y-1 active:scale-[0.97] font-body overflow-hidden"
             >
               <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent translate-x-[-200%] group-hover:translate-x-[200%] transition-transform duration-700" />
               <MousePointer2 className="h-5 w-5" />
@@ -220,22 +220,22 @@ const DiagnosticQuiz = () => {
 
             <p className="mt-4 text-xs text-muted-foreground font-body">Takes less than 60 seconds · No signup required</p>
 
-            <div className="mt-8 flex items-center justify-center gap-8 text-sm text-muted-foreground font-body">
-              <span className="flex items-center gap-2">
-                <span className="flex h-6 w-6 items-center justify-center rounded-full bg-primary/10">
-                  <Shield className="h-3 w-3 text-primary" />
+            <div className="mt-6 sm:mt-8 flex flex-wrap items-center justify-center gap-4 sm:gap-8 text-xs sm:text-sm text-muted-foreground font-body">
+              <span className="flex items-center gap-1.5 sm:gap-2">
+                <span className="flex h-5 w-5 sm:h-6 sm:w-6 items-center justify-center rounded-full bg-primary/10">
+                  <Shield className="h-2.5 w-2.5 sm:h-3 sm:w-3 text-primary" />
                 </span>
                 Evidence-based
               </span>
-              <span className="flex items-center gap-2">
-                <span className="flex h-6 w-6 items-center justify-center rounded-full bg-primary/10">
-                  <Target className="h-3 w-3 text-primary" />
+              <span className="flex items-center gap-1.5 sm:gap-2">
+                <span className="flex h-5 w-5 sm:h-6 sm:w-6 items-center justify-center rounded-full bg-primary/10">
+                  <Target className="h-2.5 w-2.5 sm:h-3 sm:w-3 text-primary" />
                 </span>
                 Personalized
               </span>
-              <span className="flex items-center gap-2">
-                <span className="flex h-6 w-6 items-center justify-center rounded-full bg-primary/10">
-                  <CheckCircle2 className="h-3 w-3 text-primary" />
+              <span className="flex items-center gap-1.5 sm:gap-2">
+                <span className="flex h-5 w-5 sm:h-6 sm:w-6 items-center justify-center rounded-full bg-primary/10">
+                  <CheckCircle2 className="h-2.5 w-2.5 sm:h-3 sm:w-3 text-primary" />
                 </span>
                 Free forever
               </span>
@@ -266,7 +266,7 @@ const DiagnosticQuiz = () => {
                 {questions.map((_, i) => (
                   <div
                     key={i}
-                    className={`flex h-7 w-7 items-center justify-center rounded-full text-xs font-bold font-body transition-all duration-300 ${
+                    className={`flex h-6 w-6 sm:h-7 sm:w-7 items-center justify-center rounded-full text-[10px] sm:text-xs font-bold font-body transition-all duration-300 ${
                       i < step - 1
                         ? "bg-primary text-primary-foreground shadow-md shadow-primary/20"
                         : i === step - 1
@@ -280,7 +280,7 @@ const DiagnosticQuiz = () => {
               </div>
             </div>
 
-            <h3 className="font-display text-2xl font-700 text-foreground text-balance md:text-3xl" style={{ lineHeight: '1.2' }}>
+            <h3 className="font-display text-xl sm:text-2xl font-700 text-foreground text-balance md:text-3xl" style={{ lineHeight: '1.2' }}>
               {currentQ.question}
             </h3>
 
@@ -376,10 +376,10 @@ const DiagnosticQuiz = () => {
               </div>
             </div>
 
-            <div className="mt-10 flex flex-wrap gap-4">
+            <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4">
               <button
                 onClick={restart}
-                className="inline-flex items-center gap-2 rounded-xl border-2 border-border px-6 py-3 text-sm font-bold text-foreground transition-all hover:bg-muted hover:shadow-sm active:scale-[0.97] font-body"
+                className="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-border px-6 py-3 text-sm font-bold text-foreground transition-all hover:bg-muted hover:shadow-sm active:scale-[0.97] font-body"
               >
                 Retake Assessment
               </button>
@@ -387,7 +387,7 @@ const DiagnosticQuiz = () => {
                 href="https://micegoneguide.com/how-to-get-rid-of-mice/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-xl bg-primary px-8 py-3 text-sm font-bold text-primary-foreground shadow-lg shadow-primary/20 transition-all hover:shadow-xl hover:-translate-y-0.5 active:scale-[0.97] font-body"
+                className="inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-8 py-3 text-sm font-bold text-primary-foreground shadow-lg shadow-primary/20 transition-all hover:shadow-xl hover:-translate-y-0.5 active:scale-[0.97] font-body"
               >
                 Go to Removal Guide <ChevronRight className="h-4 w-4" />
               </a>

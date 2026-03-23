@@ -36,8 +36,8 @@ const SituationPicker = () => {
   const headRef = useScrollReveal(0);
 
   return (
-    <section className="py-20 md:py-28">
-      <div className="mx-auto max-w-6xl px-6">
+    <section className="py-14 sm:py-20 md:py-28">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div ref={headRef} className="mb-12 max-w-2xl">
           <h2 className="font-display text-3xl font-600 text-foreground md:text-4xl text-balance">
             What's your situation?

@@ -19,13 +19,13 @@ const HeroSection = () => {
         <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/85 to-background/60" />
       </div>
 
-      <div className="relative mx-auto max-w-6xl px-6 py-24 md:py-36">
+      <div className="relative mx-auto max-w-6xl px-4 sm:px-6 py-16 sm:py-24 md:py-36">
         <div className="max-w-2xl">
           <div ref={headRef}>
             <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-accent font-body">
               Evidence-Based Mouse Control
             </p>
-            <h1 className="font-display text-4xl font-700 leading-[1.1] text-foreground md:text-5xl lg:text-6xl text-balance">
+            <h1 className="font-display text-3xl font-700 leading-[1.1] text-foreground sm:text-4xl md:text-5xl lg:text-6xl text-balance">
               Find the right guide for your mouse problem
             </h1>
           </div>
@@ -37,7 +37,7 @@ const HeroSection = () => {
             </p>
           </div>
 
-          <div ref={ctaRef} className="mt-8 flex flex-wrap gap-4">
+          <div ref={ctaRef} className="mt-6 sm:mt-8 flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4">
             <a
               href="https://micegoneguide.com/how-to-get-rid-of-mice/"
               target="_blank"

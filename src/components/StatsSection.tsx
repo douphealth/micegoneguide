@@ -14,7 +14,7 @@ const StatsSection = () => {
   return (
     <section className="relative py-16 md:py-24 overflow-hidden">
       <div className="absolute inset-0 bg-gradient-to-b from-muted/40 to-background" />
-      <div className="relative mx-auto max-w-6xl px-6">
+      <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
         <div ref={headRef} className="mb-12 text-center">
           <span className="inline-block rounded-full bg-destructive/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-destructive font-body mb-3">
             Critical Facts

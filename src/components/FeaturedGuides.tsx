@@ -58,8 +58,8 @@ const FeaturedGuides = () => {
   const headRef = useScrollReveal(0);
 
   return (
-    <section className="bg-muted/30 py-20 md:py-28">
-      <div className="mx-auto max-w-6xl px-6">
+    <section className="bg-muted/30 py-14 sm:py-20 md:py-28">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div ref={headRef} className="mb-12 text-center">
           <h2 className="font-display text-3xl font-600 text-foreground md:text-4xl text-balance">
             Most popular guides
@@ -110,7 +110,7 @@ const FeaturedGuides = () => {
         })()}
 
         {/* Remaining guides in a grid with images */}
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
           {guides.slice(1).map((g, i) => {
             const ref = useScrollReveal((i + 1) * 70);
             return (
@@ -122,7 +122,7 @@ const FeaturedGuides = () => {
                 ref={ref as any}
                 className="group flex flex-col overflow-hidden rounded-lg border border-border bg-card transition-all duration-200 hover:shadow-lg hover:-translate-y-1 active:scale-[0.98]"
               >
-                <div className="relative h-40 overflow-hidden">
+                <div className="relative h-28 sm:h-40 overflow-hidden">
                   <img
                     src={g.image}
                     alt={g.alt}
@@ -133,16 +133,16 @@ const FeaturedGuides = () => {
                     {g.tag}
                   </span>
                 </div>
-                <div className="flex flex-1 flex-col justify-between p-5">
+                <div className="flex flex-1 flex-col justify-between p-3 sm:p-5">
                   <div>
-                    <h3 className="font-display text-lg font-600 text-foreground group-hover:text-primary transition-colors">
+                    <h3 className="font-display text-sm sm:text-lg font-600 text-foreground group-hover:text-primary transition-colors">
                       {g.title}
                     </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-muted-foreground font-body text-pretty line-clamp-2">
+                    <p className="mt-1 sm:mt-2 text-xs sm:text-sm leading-relaxed text-muted-foreground font-body text-pretty line-clamp-2">
                       {g.desc}
                     </p>
                   </div>
-                  <div className="mt-4 flex items-center gap-1 text-sm font-semibold text-primary group-hover:gap-2 transition-all font-body">
+                  <div className="mt-2 sm:mt-4 flex items-center gap-1 text-xs sm:text-sm font-semibold text-primary group-hover:gap-2 transition-all font-body">
                     Read guide <ArrowRight className="h-4 w-4" />
                   </div>
                 </div>
