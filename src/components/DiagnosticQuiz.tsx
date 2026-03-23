@@ -199,7 +199,7 @@ const DiagnosticQuiz = () => {
               </span>
             </div>
 
-            <h2 className="font-display text-4xl font-700 text-foreground md:text-5xl lg:text-6xl text-balance" style={{ lineHeight: '1.05' }}>
+            <h2 className="font-display text-3xl font-700 text-foreground sm:text-4xl md:text-5xl lg:text-6xl text-balance" style={{ lineHeight: '1.05' }}>
               Do you have a<br />
               <span className="text-primary">mouse problem?</span>
             </h2>
