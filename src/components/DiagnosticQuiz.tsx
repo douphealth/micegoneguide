@@ -220,22 +220,22 @@ const DiagnosticQuiz = () => {
 
             <p className="mt-4 text-xs text-muted-foreground font-body">Takes less than 60 seconds · No signup required</p>
 
-            <div className="mt-8 flex items-center justify-center gap-8 text-sm text-muted-foreground font-body">
-              <span className="flex items-center gap-2">
-                <span className="flex h-6 w-6 items-center justify-center rounded-full bg-primary/10">
-                  <Shield className="h-3 w-3 text-primary" />
+            <div className="mt-6 sm:mt-8 flex flex-wrap items-center justify-center gap-4 sm:gap-8 text-xs sm:text-sm text-muted-foreground font-body">
+              <span className="flex items-center gap-1.5 sm:gap-2">
+                <span className="flex h-5 w-5 sm:h-6 sm:w-6 items-center justify-center rounded-full bg-primary/10">
+                  <Shield className="h-2.5 w-2.5 sm:h-3 sm:w-3 text-primary" />
                 </span>
                 Evidence-based
               </span>
-              <span className="flex items-center gap-2">
-                <span className="flex h-6 w-6 items-center justify-center rounded-full bg-primary/10">
-                  <Target className="h-3 w-3 text-primary" />
+              <span className="flex items-center gap-1.5 sm:gap-2">
+                <span className="flex h-5 w-5 sm:h-6 sm:w-6 items-center justify-center rounded-full bg-primary/10">
+                  <Target className="h-2.5 w-2.5 sm:h-3 sm:w-3 text-primary" />
                 </span>
                 Personalized
               </span>
-              <span className="flex items-center gap-2">
-                <span className="flex h-6 w-6 items-center justify-center rounded-full bg-primary/10">
-                  <CheckCircle2 className="h-3 w-3 text-primary" />
+              <span className="flex items-center gap-1.5 sm:gap-2">
+                <span className="flex h-5 w-5 sm:h-6 sm:w-6 items-center justify-center rounded-full bg-primary/10">
+                  <CheckCircle2 className="h-2.5 w-2.5 sm:h-3 sm:w-3 text-primary" />
                 </span>
                 Free forever
               </span>
