@@ -13,7 +13,7 @@ const TrustBar = () => {
 
   return (
     <section ref={ref} className="border-y border-border bg-muted/50 py-8">
-      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-8 px-6 md:gap-16">
+      <div className="mx-auto grid max-w-6xl grid-cols-2 gap-4 px-4 sm:flex sm:flex-wrap sm:items-center sm:justify-center sm:gap-8 sm:px-6 md:gap-16">
         {items.map((item) => (
           <div key={item.label} className="flex items-center gap-3">
             <item.icon className="h-5 w-5 text-primary" strokeWidth={1.8} />

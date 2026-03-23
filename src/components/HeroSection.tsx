@@ -37,7 +37,7 @@ const HeroSection = () => {
             </p>
           </div>
 
-          <div ref={ctaRef} className="mt-8 flex flex-wrap gap-4">
+          <div ref={ctaRef} className="mt-6 sm:mt-8 flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4">
             <a
               href="https://micegoneguide.com/how-to-get-rid-of-mice/"
               target="_blank"

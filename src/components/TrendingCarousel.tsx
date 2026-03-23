@@ -130,7 +130,7 @@ const TrendingCarousel = () => {
               <TrendingUp className="h-4.5 w-4.5 text-destructive" strokeWidth={2} />
             </div>
             <div>
-              <h2 className="font-display text-xl font-600 text-foreground md:text-2xl">
+              <h2 className="font-display text-lg font-600 text-foreground sm:text-xl md:text-2xl">
                 Trending Now
               </h2>
               <p className="text-xs text-muted-foreground font-body flex items-center gap-1.5">

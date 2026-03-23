@@ -142,7 +142,7 @@ const FeaturedGuides = () => {
                       {g.desc}
                     </p>
                   </div>
-                  <div className="mt-4 flex items-center gap-1 text-sm font-semibold text-primary group-hover:gap-2 transition-all font-body">
+                  <div className="mt-2 sm:mt-4 flex items-center gap-1 text-xs sm:text-sm font-semibold text-primary group-hover:gap-2 transition-all font-body">
                     Read guide <ArrowRight className="h-4 w-4" />
                   </div>
                 </div>

@@ -50,8 +50,8 @@ const MoreGuides = () => {
   const headRef = useScrollReveal(0);
 
   return (
-    <section className="py-20 md:py-28">
-      <div className="mx-auto max-w-6xl px-6">
+    <section className="py-14 sm:py-20 md:py-28">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div ref={headRef} className="mb-12 text-center">
           <span className="inline-block rounded-full bg-muted px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-muted-foreground font-body">
             Deep Dives

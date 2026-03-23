@@ -53,7 +53,7 @@ const SeasonalBanner = () => {
 
   return (
     <section ref={ref} className={`py-6 ${msg.urgent ? "bg-accent/10 border-y border-accent/20" : "bg-primary/5 border-y border-primary/10"}`}>
-      <div className="mx-auto flex max-w-6xl flex-col items-center gap-4 px-6 md:flex-row md:gap-6">
+      <div className="mx-auto flex max-w-6xl flex-col items-center gap-3 px-4 sm:px-6 md:flex-row md:gap-6">
         <div className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full ${msg.urgent ? "bg-accent/20" : "bg-primary/10"}`}>
           {msg.urgent ? <AlertTriangle className="h-5 w-5 text-accent" /> : <Clock className="h-5 w-5 text-primary" />}
         </div>

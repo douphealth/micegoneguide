@@ -25,7 +25,7 @@ const FooterCTA = () => {
           A single pair can produce over 60 offspring per year. 
           Start with the removal guide and take back your home today.
         </p>
-        <div className="mt-8 flex flex-wrap justify-center gap-4">
+        <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row flex-wrap justify-center gap-3 sm:gap-4">
           <a
             href="https://micegoneguide.com/how-to-get-rid-of-mice/"
             target="_blank"

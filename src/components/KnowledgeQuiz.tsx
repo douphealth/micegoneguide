@@ -130,7 +130,7 @@ const KnowledgeQuiz = () => {
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_40%_at_20%_0%,hsl(var(--primary)/0.06),transparent)]" />
       <div className="absolute top-40 right-0 w-80 h-80 rounded-full bg-accent/[0.04] blur-3xl pointer-events-none" />
 
-      <div className="relative mx-auto max-w-3xl px-6">
+      <div className="relative mx-auto max-w-3xl px-4 sm:px-6">
         {!started ? (
           <div className="text-center">
             {/* Animated icon cluster */}

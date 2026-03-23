@@ -179,7 +179,7 @@ const DiagnosticQuiz = () => {
       <div className="absolute top-20 left-10 w-72 h-72 rounded-full bg-primary/[0.04] blur-3xl pointer-events-none" />
       <div className="absolute bottom-20 right-10 w-96 h-96 rounded-full bg-accent/[0.04] blur-3xl pointer-events-none" />
 
-      <div className="relative mx-auto max-w-3xl px-6">
+      <div className="relative mx-auto max-w-3xl px-4 sm:px-6">
         {/* Intro */}
         {step === 0 && (
           <div className="text-center">
