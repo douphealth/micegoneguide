@@ -17,7 +17,7 @@ const FooterCTA = () => {
         <div className="absolute inset-0 bg-primary/85" />
       </div>
 
-      <div className="relative mx-auto max-w-3xl px-6 text-center">
+      <div className="relative mx-auto max-w-3xl px-4 sm:px-6 text-center">
         <h2 className="font-display text-3xl font-600 text-primary-foreground md:text-4xl text-balance">
           Don't wait — mice multiply fast
         </h2>
