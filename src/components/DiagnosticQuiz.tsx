@@ -210,7 +210,7 @@ const DiagnosticQuiz = () => {
 
             <button
               onClick={() => setStep(1)}
-              className="group mt-10 relative inline-flex items-center gap-3 rounded-xl bg-primary px-12 py-5 text-lg font-bold text-primary-foreground shadow-2xl shadow-primary/25 transition-all duration-300 hover:shadow-3xl hover:shadow-primary/35 hover:-translate-y-1 active:scale-[0.97] font-body overflow-hidden"
+              className="group mt-8 sm:mt-10 relative inline-flex items-center gap-2 sm:gap-3 rounded-xl bg-primary px-8 py-4 sm:px-12 sm:py-5 text-base sm:text-lg font-bold text-primary-foreground shadow-2xl shadow-primary/25 transition-all duration-300 hover:shadow-3xl hover:shadow-primary/35 hover:-translate-y-1 active:scale-[0.97] font-body overflow-hidden"
             >
               <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent translate-x-[-200%] group-hover:translate-x-[200%] transition-transform duration-700" />
               <MousePointer2 className="h-5 w-5" />
