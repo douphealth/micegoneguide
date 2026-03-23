@@ -59,7 +59,7 @@ const FeaturedGuides = () => {
 
   return (
     <section className="bg-muted/30 py-14 sm:py-20 md:py-28">
-      <div className="mx-auto max-w-6xl px-6">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div ref={headRef} className="mb-12 text-center">
           <h2 className="font-display text-3xl font-600 text-foreground md:text-4xl text-balance">
             Most popular guides
