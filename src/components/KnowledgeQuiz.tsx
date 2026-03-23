@@ -260,7 +260,7 @@ const KnowledgeQuiz = () => {
                 {quizQuestions.map((_, i) => (
                   <div
                     key={i}
-                    className={`flex h-7 w-7 items-center justify-center rounded-full text-xs font-bold font-body transition-all duration-300 ${
+                    className={`flex h-5 w-5 sm:h-7 sm:w-7 items-center justify-center rounded-full text-[9px] sm:text-xs font-bold font-body transition-all duration-300 ${
                       i < currentQ
                         ? "bg-accent text-accent-foreground shadow-md shadow-accent/20"
                         : i === currentQ
