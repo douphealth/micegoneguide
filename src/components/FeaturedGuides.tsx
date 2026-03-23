@@ -122,7 +122,7 @@ const FeaturedGuides = () => {
                 ref={ref as any}
                 className="group flex flex-col overflow-hidden rounded-lg border border-border bg-card transition-all duration-200 hover:shadow-lg hover:-translate-y-1 active:scale-[0.98]"
               >
-                <div className="relative h-40 overflow-hidden">
+                <div className="relative h-28 sm:h-40 overflow-hidden">
                   <img
                     src={g.image}
                     alt={g.alt}
