@@ -135,7 +135,7 @@ const FeaturedGuides = () => {
                 </div>
                 <div className="flex flex-1 flex-col justify-between p-3 sm:p-5">
                   <div>
-                    <h3 className="font-display text-lg font-600 text-foreground group-hover:text-primary transition-colors">
+                    <h3 className="font-display text-sm sm:text-lg font-600 text-foreground group-hover:text-primary transition-colors">
                       {g.title}
                     </h3>
                     <p className="mt-2 text-sm leading-relaxed text-muted-foreground font-body text-pretty line-clamp-2">
