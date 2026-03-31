@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
+import mggLogo from "@/assets/mgg-logo.png";
 
 const links = [
   { label: "Assessment", href: "#diagnostic-quiz" },
@@ -34,7 +35,7 @@ const StickyNav = () => {
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-3">
         <a href="https://micegoneguide.com" className="flex items-center gap-2" target="_blank" rel="noopener noreferrer">
-          <img src="/logo.png" alt="Mice Gone Guide" className="h-9 w-9 rounded-full" />
+          <img src={mggLogo} alt="Mice Gone Guide" className="h-9 w-9 rounded-full" width={36} height={36} />
           <span className="font-display text-lg font-600 text-foreground">Mice Gone Guide</span>
         </a>
 
