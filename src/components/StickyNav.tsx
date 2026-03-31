@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
+import mggLogo from "@/assets/mgg-logo.png";
 
 const links = [
   { label: "Assessment", href: "#diagnostic-quiz" },
