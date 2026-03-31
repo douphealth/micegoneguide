@@ -1,3 +1,5 @@
+import mggLogo from "@/assets/mgg-logo.png";
+
 const SiteFooter = () => (
   <footer className="border-t border-border bg-muted/40 py-10">
     <div className="mx-auto max-w-6xl px-6">
