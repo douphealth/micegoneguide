@@ -32,8 +32,8 @@ const HeroSection = () => {
 
           <div ref={subRef}>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground text-pretty font-body">
-              Step-by-step removal, prevention, and safety guides tested in real homes. 
-              Trusted by thousands of homeowners since 2024.
+              Step-by-step removal, prevention, and safety guides. 
+              Answer 5 quick questions below to find the one you need.
             </p>
           </div>
 

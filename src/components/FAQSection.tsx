@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: "What's the fastest way to get rid of mice?",
-    a: "A 3-step approach: (1) Set snap traps along walls with peanut butter bait — use at least 6–12 traps for a typical home. (2) Seal all entry points with steel wool and caulk. (3) Remove food sources by storing food in airtight containers. Most homeowners see results within 7–14 days.",
+    a: "A 3-step approach: (1) Set snap traps along walls with peanut butter bait — use at least 6–12 traps for a typical home. (2) Seal all entry points with steel wool and caulk. (3) Remove food sources by storing food in airtight containers.",
     link: "https://micegoneguide.com/how-to-get-rid-of-mice/",
     linkText: "Complete removal guide →",
   },
@@ -35,7 +35,7 @@ const faqs = [
   },
   {
     q: "How do mice get into my house?",
-    a: "Mice enter through gaps as small as ¼ inch (6mm) — the width of a pencil. Common entry points include: gaps around pipes and wires, door sweeps, garage door seals, foundation cracks, roof vents, and where siding meets the foundation. A thorough inspection and sealing is the #1 prevention method.",
+    a: "Mice enter through gaps as small as ¼ inch (6mm) — the width of a pencil. Common entry points include: gaps around pipes and wires, door sweeps, garage door seals, foundation cracks, roof vents, and where siding meets the foundation. A thorough inspection and sealing is a key prevention step.",
     link: "https://micegoneguide.com/how-to-keep-mice-away-from-your-home/",
     linkText: "Prevention & sealing guide →",
   },
@@ -72,7 +72,7 @@ const FAQSection = () => {
             Frequently asked questions
           </h2>
           <p className="mx-auto mt-3 max-w-lg text-lg text-muted-foreground font-body text-pretty">
-            Quick answers to the questions homeowners ask most — with links to our detailed guides.
+            Quick answers to common questions — with links to our detailed guides.
           </p>
         </div>
 
