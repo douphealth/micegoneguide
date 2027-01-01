@@ -15,14 +15,14 @@ const guides = [
   {
     title: "Mice in Walls — What to Do",
     desc: "Hear scratching inside walls? Learn how to locate, trap, and prevent wall-dwelling mice.",
-    link: "https://micegoneguide.com/how-to-get-mice-out-of-walls/",
+    link: "https://micegoneguide.com/how-to-get-rid-of-mice-in-walls/",
     image: guideWalls,
     alt: "Interior wall with rodent damage hole",
   },
   {
     title: "Mouse-Proofing Your Garage",
-    desc: "Garages are the #1 entry point. Seal doors, vents, and utility gaps to block access.",
-    link: "https://micegoneguide.com/how-to-keep-mice-out-of-your-garage/",
+    desc: "Garages are a common entry point. Seal doors, vents, and utility gaps to block access.",
+    link: "https://micegoneguide.com/how-to-get-rid-of-mice-in-garage/",
     image: guideGarage,
     alt: "Homeowner inspecting garage door seal",
   },
@@ -32,17 +32,17 @@ const textGuides = [
   {
     title: "Mice vs. Rats — Key Differences",
     desc: "Size, behavior, droppings, and damage patterns — identify which rodent you're dealing with.",
-    link: "https://micegoneguide.com/mice-vs-rats/",
+    link: "https://micegoneguide.com/rats-vs-mice-whats-the-difference/",
   },
   {
     title: "Do Ultrasonic Repellers Work?",
     desc: "The truth about ultrasonic mouse repellers — what research says vs. marketing claims.",
-    link: "https://micegoneguide.com/ultrasonic-mouse-repellers/",
+    link: "https://micegoneguide.com/electronic-and-ultrasonic-pest-repellers/",
   },
   {
     title: "Essential Oils for Mouse Control",
     desc: "Which essential oils show promise, proper application methods, and realistic expectations.",
-    link: "https://micegoneguide.com/essential-oils-for-mice/",
+    link: "https://micegoneguide.com/peppermint-oil-for-mouse-repellent/",
   },
 ];
 
@@ -57,7 +57,7 @@ const MoreGuides = () => {
             Deep Dives
           </span>
           <h2 className="mt-4 font-display text-3xl font-600 text-foreground md:text-4xl text-balance leading-[1.15]">
-            More expert guides
+            More guides
           </h2>
           <p className="mx-auto mt-3 max-w-xl text-lg text-muted-foreground font-body text-pretty">
             In-depth articles on specific topics — from trap comparisons to wall infestations.

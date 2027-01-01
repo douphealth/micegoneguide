@@ -19,7 +19,7 @@ const articles = [
     categoryColor: "bg-accent/15 text-accent",
     hot: true,
     readTime: "8 min",
-    updated: "Trending",
+    updated: "Start Here",
   },
   {
     title: "How to Keep Mice Away From Your Home",
@@ -49,7 +49,7 @@ const articles = [
     updated: "Critical Read",
   },
   {
-    title: "Best Mouse Traps — Expert Comparison & Guide",
+    title: "Best Mouse Traps — Comparison & Guide",
     link: "https://micegoneguide.com/best-mouse-traps/",
     category: "Traps",
     categoryColor: "bg-accent/15 text-accent",
@@ -59,21 +59,21 @@ const articles = [
   },
   {
     title: "Mice in Walls — How to Detect & Remove Them",
-    link: "https://micegoneguide.com/mice-in-walls/",
+    link: "https://micegoneguide.com/how-to-get-rid-of-mice-in-walls/",
     category: "Advanced",
     categoryColor: "bg-primary/15 text-primary",
     hot: false,
     readTime: "8 min",
-    updated: "Trending",
+    updated: "In Depth",
   },
   {
     title: "Mice vs Rats — How to Tell the Difference",
-    link: "https://micegoneguide.com/mice-vs-rats/",
+    link: "https://micegoneguide.com/rats-vs-mice-whats-the-difference/",
     category: "Identification",
     categoryColor: "bg-muted text-foreground",
     hot: false,
     readTime: "5 min",
-    updated: "Popular",
+    updated: "Quick Read",
   },
 ];
 
@@ -86,13 +86,6 @@ const TrendingCarousel = () => {
   const [isPaused, setIsPaused] = useState(false);
   const offsetRef = useRef(0);
   const rafRef = useRef<number>();
-
-  // Live clock for "freshness" feel
-  const [now, setNow] = useState(new Date());
-  useEffect(() => {
-    const t = setInterval(() => setNow(new Date()), 60_000);
-    return () => clearInterval(t);
-  }, []);
 
   // Smooth infinite scroll animation
   useEffect(() => {
@@ -119,8 +112,6 @@ const TrendingCarousel = () => {
     };
   }, [isPaused]);
 
-  const timeStr = now.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
-
   return (
     <section ref={sectionRef} className="py-12 md:py-16 overflow-hidden border-y border-border bg-card/50">
       <div className="mx-auto max-w-6xl px-6 mb-6">
@@ -131,14 +122,14 @@ const TrendingCarousel = () => {
             </div>
             <div>
               <h2 className="font-display text-lg font-600 text-foreground sm:text-xl md:text-2xl">
-                Trending Now
+                Guides to Read
               </h2>
               <p className="text-xs text-muted-foreground font-body flex items-center gap-1.5">
                 <span className="relative flex h-2 w-2">
                   <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-75" />
                   <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
                 </span>
-                Live · Updated {timeStr}
+                Free to read
               </p>
             </div>
           </div>
@@ -179,7 +170,7 @@ const TrendingCarousel = () => {
                   </span>
                   {a.hot && (
                     <span className="inline-flex items-center gap-0.5 rounded-md bg-destructive/10 px-2 py-0.5 text-[11px] font-semibold text-destructive font-body">
-                      <Flame className="h-3 w-3" /> Hot
+                      <Flame className="h-3 w-3" /> Key guide
                     </span>
                   )}
                 </div>

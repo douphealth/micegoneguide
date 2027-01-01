@@ -4,8 +4,8 @@ import { Shield, FlaskConical, Home, RefreshCw } from "lucide-react";
 const items = [
   { icon: FlaskConical, label: "Evidence-Based", desc: "Grounded in pest science" },
   { icon: RefreshCw, label: "Updated 2026", desc: "Reviewed & refreshed" },
-  { icon: Home, label: "Tested Methods", desc: "Real homes, real results" },
-  { icon: Shield, label: "Safety First", desc: "Kid & pet safe guidance" },
+  { icon: Home, label: "Free Home Check", desc: "5 questions, no signup" },
+  { icon: Shield, label: "Safety First", desc: "Cleanup guide included" },
 ];
 
 const TrustBar = () => {

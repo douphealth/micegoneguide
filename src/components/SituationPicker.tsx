@@ -5,7 +5,7 @@ const situations = [
   {
     icon: Ear,
     title: "I hear scratching or noises",
-    desc: "Sounds in walls, ceilings, or under floors — especially at night — are the #1 sign of active mice.",
+    desc: "Sounds in walls, ceilings, or under floors — especially at night — are a common sign of active mice.",
     link: "https://micegoneguide.com/signs-of-mice-infestation/",
     cta: "Identify the signs →",
   },

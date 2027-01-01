@@ -9,9 +9,9 @@ import guideCleanup from "@/assets/guide-cleanup.jpg";
 const guides = [
   {
     title: "How to Get Rid of Mice",
-    desc: "Complete step-by-step removal using traps, exclusion, and sanitation — works in 7–14 days.",
+    desc: "Complete step-by-step removal using traps, exclusion, and sanitation.",
     link: "https://micegoneguide.com/how-to-get-rid-of-mice/",
-    tag: "Most Popular",
+    tag: "Removal",
     tagColor: "bg-accent text-accent-foreground",
     image: guideRemoval,
     alt: "Homeowner inspecting kitchen for mouse entry points",
@@ -62,11 +62,11 @@ const FeaturedGuides = () => {
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div ref={headRef} className="mb-12 text-center">
           <h2 className="font-display text-3xl font-600 text-foreground md:text-4xl text-balance">
-            Most popular guides
+            Featured guides
           </h2>
           <p className="mx-auto mt-3 max-w-xl text-lg text-muted-foreground font-body text-pretty">
-            The five guides homeowners read most — each one a complete, 
-            evidence-based walkthrough you can follow today.
+            Five guides to start with — removal, signs, prevention, 
+            repellents, and safe cleanup.
           </p>
         </div>
 
